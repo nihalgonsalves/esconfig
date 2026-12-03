@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.1](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.19.0...esconfig-v0.19.1) (2026-12-03)
+
+
+### Features
+
+* **oxlint:** support tsrs ([#297](https://github.com/nihalgonsalves/esconfig/issues/297)) ([003a1fe](https://github.com/nihalgonsalves/esconfig/commit/003a1fea7c0a5f9d139bec636ff83865fdf3e96c))
+
 ## [0.19.0](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.18.2...esconfig-v0.19.0) (2026-11-25)
 
 
