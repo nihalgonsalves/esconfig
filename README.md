@@ -7,7 +7,15 @@ Shared ECMAScript Config (TypeScript, oxlint, oxfmt)
 1. Install
 
    ```sh
-   pnpm add -D @nihalgonsalves/esconfig typescript oxlint oxlint-tsgolint oxfmt
+   pnpm add -D @nihalgonsalves/esconfig typescript oxlint oxfmt
+   ```
+
+   and either tsgolint or tsrs:
+
+   ```sh
+   pnpm add -D oxlint-tsgolint
+   # or
+   pnpm add -D tsrs
    ```
 
 2. `tsconfig.json`
