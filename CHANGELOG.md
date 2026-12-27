@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.2](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.19.1...esconfig-v0.19.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** require tsrs ^7.1.0 and oxlint ^1.98.0 as peer dependencies ([fc47214](https://github.com/nihalgonsalves/esconfig/commit/fc472141ba25b27c5991e79e0e41dc36ca9185e7))
+
 ## [0.19.1](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.19.0...esconfig-v0.19.1) (2026-12-03)
 
 
