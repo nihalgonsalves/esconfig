@@ -1,0 +1,9 @@
+{
+  "name": "oxlint-lsp",
+  "description": "oxlint language server (pnpm exec oxlint --lsp) for live lint diagnostics, type-aware when .oxlintrc.json enables options.typeAware",
+  "author": { "name": "Nihal Gonsalves", "url": "https://github.com/nihalgonsalves" },
+  "homepage": "https://github.com/nihalgonsalves/esconfig#claude-code-plugins",
+  "repository": "https://github.com/nihalgonsalves/esconfig",
+  "license": "MIT",
+  "keywords": ["oxlint", "lsp", "lint"]
+}

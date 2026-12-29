@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/knip/schema.json",
-  "entry": ["test.ts"],
+  "entry": ["test.ts", "plugins/*/scripts/*.ts"],
   "project": ["**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}"],
   "ignoreDependencies": ["@commitlint/cli"],
 }

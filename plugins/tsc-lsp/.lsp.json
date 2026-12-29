@@ -1,0 +1,12 @@
+{
+  "typescript": {
+    "command": "pnpm",
+    "args": ["exec", "tsc", "--lsp", "--stdio"],
+    "extensionToLanguage": {
+      ".ts": "typescript",
+      ".tsx": "typescriptreact",
+      ".mts": "typescript",
+      ".cts": "typescript"
+    }
+  }
+}

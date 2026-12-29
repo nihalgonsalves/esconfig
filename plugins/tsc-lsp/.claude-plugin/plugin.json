@@ -1,0 +1,9 @@
+{
+  "name": "tsc-lsp",
+  "description": "TypeScript 7 (tsgo) language server (pnpm exec tsc --lsp --stdio) for diagnostics and code navigation",
+  "author": { "name": "Nihal Gonsalves", "url": "https://github.com/nihalgonsalves" },
+  "homepage": "https://github.com/nihalgonsalves/esconfig#claude-code-plugins",
+  "repository": "https://github.com/nihalgonsalves/esconfig",
+  "license": "MIT",
+  "keywords": ["typescript", "tsgo", "lsp"]
+}

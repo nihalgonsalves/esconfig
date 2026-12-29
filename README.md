@@ -59,3 +59,30 @@ Shared ECMAScript Config (TypeScript, oxlint, oxfmt)
    ```
 
 6. Done! Don't forget to run `build`, `lint` and `format:check` in your CI workflow.
+
+## Claude Code plugins
+
+This repository is also a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) (`esconfig`) with plugins that enforce the config above:
+
+| Plugin       | What it does                                                                                                                  |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| `oxc-hooks`  | After each `Edit`/`Write`, formats the file with oxfmt, then lints it with oxlint and passes any warnings or errors to Claude |
+| `oxlint-lsp` | oxlint language server (`pnpm exec oxlint --lsp`)                                                                             |
+| `tsc-lsp`    | TypeScript 7 language server (`pnpm exec tsc --lsp --stdio`)                                                                  |
+
+Enable them in the repo's `.claude/settings.json`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "esconfig": {
+      "source": { "source": "github", "repo": "nihalgonsalves/esconfig" }
+    }
+  },
+  "enabledPlugins": {
+    "oxc-hooks@esconfig": true,
+    "oxlint-lsp@esconfig": true,
+    "tsc-lsp@esconfig": true
+  }
+}
+```

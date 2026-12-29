@@ -1,0 +1,9 @@
+{
+  "name": "oxc-hooks",
+  "description": "After each Edit/Write, format the file with oxfmt, then lint it with oxlint and report findings to Claude. Each tool runs only if the project has it installed.",
+  "author": { "name": "Nihal Gonsalves", "url": "https://github.com/nihalgonsalves" },
+  "homepage": "https://github.com/nihalgonsalves/esconfig#claude-code-plugins",
+  "repository": "https://github.com/nihalgonsalves/esconfig",
+  "license": "MIT",
+  "keywords": ["oxfmt", "oxlint", "format", "lint", "hooks"]
+}
