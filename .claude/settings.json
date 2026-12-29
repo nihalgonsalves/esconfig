@@ -1,0 +1,12 @@
+{
+  "extraKnownMarketplaces": {
+    "esconfig": {
+      "source": { "source": "directory", "path": "./" }
+    }
+  },
+  "enabledPlugins": {
+    "oxc-hooks@esconfig": true,
+    "oxlint-lsp@esconfig": true,
+    "tsc-lsp@esconfig": true
+  }
+}

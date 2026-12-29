@@ -6,11 +6,7 @@
       ".js": "javascript",
       ".jsx": "javascriptreact",
       ".mjs": "javascript",
-      ".cjs": "javascript",
-      ".ts": "typescript",
-      ".tsx": "typescriptreact",
-      ".mts": "typescript",
-      ".cts": "typescript"
+      ".cjs": "javascript"
     }
   }
 }

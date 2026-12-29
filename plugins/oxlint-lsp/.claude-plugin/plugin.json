@@ -1,6 +1,6 @@
 {
   "name": "oxlint-lsp",
-  "description": "oxlint language server (pnpm exec oxlint --lsp) for live lint diagnostics, type-aware when .oxlintrc.json enables options.typeAware",
+  "description": "oxlint language server (pnpm exec oxlint --lsp) for live lint diagnostics in JavaScript files (.js/.jsx/.mjs/.cjs). TypeScript files go to tsc-lsp, and oxc-hooks lints them on every edit",
   "author": { "name": "Nihal Gonsalves", "url": "https://github.com/nihalgonsalves" },
   "homepage": "https://github.com/nihalgonsalves/esconfig#claude-code-plugins",
   "repository": "https://github.com/nihalgonsalves/esconfig",

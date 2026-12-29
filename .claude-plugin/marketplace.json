@@ -15,7 +15,7 @@
     {
       "name": "oxlint-lsp",
       "source": "./plugins/oxlint-lsp",
-      "description": "oxlint language server (oxlint --lsp) for live lint diagnostics",
+      "description": "oxlint language server (oxlint --lsp) for live lint diagnostics in JavaScript files; TypeScript files are left to tsc-lsp",
       "category": "development"
     },
     {
