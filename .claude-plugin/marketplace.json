@@ -1,0 +1,28 @@
+{
+  "name": "esconfig",
+  "description": "Claude Code plugins that enforce @nihalgonsalves/esconfig conventions: oxfmt/oxlint hooks, oxlint and tsc LSPs, and a check-on-stop guardrail",
+  "owner": {
+    "name": "Nihal Gonsalves",
+    "url": "https://github.com/nihalgonsalves"
+  },
+  "plugins": [
+    {
+      "name": "oxc-hooks",
+      "source": "./plugins/oxc-hooks",
+      "description": "After each Edit/Write, format the file with oxfmt, then lint it with oxlint and report findings to Claude",
+      "category": "development"
+    },
+    {
+      "name": "oxlint-lsp",
+      "source": "./plugins/oxlint-lsp",
+      "description": "oxlint language server (oxlint --lsp) for live lint diagnostics",
+      "category": "development"
+    },
+    {
+      "name": "tsc-lsp",
+      "source": "./plugins/tsc-lsp",
+      "description": "TypeScript 7 (tsgo) language server (tsc --lsp --stdio)",
+      "category": "development"
+    }
+  ]
+}

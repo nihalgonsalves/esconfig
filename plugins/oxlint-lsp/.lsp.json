@@ -1,0 +1,16 @@
+{
+  "oxlint": {
+    "command": "pnpm",
+    "args": ["exec", "oxlint", "--lsp"],
+    "extensionToLanguage": {
+      ".js": "javascript",
+      ".jsx": "javascriptreact",
+      ".mjs": "javascript",
+      ".cjs": "javascript",
+      ".ts": "typescript",
+      ".tsx": "typescriptreact",
+      ".mts": "typescript",
+      ".cts": "typescript"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Format with oxfmt, then lint with oxlint, after each file edit",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/oxc-hook.ts\"",
+            "timeout": 60,
+            "statusMessage": "oxfmt + oxlint"
+          }
+        ]
+      }
+    ]
+  }
+}
