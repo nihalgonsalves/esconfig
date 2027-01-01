@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.19.3](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.19.2...esconfig-v0.19.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* match org-scope imports and keep side-effect imports first in oxfmt config ([57f098e](https://github.com/nihalgonsalves/esconfig/commit/57f098efa0ed9705d2f9178b36dbd5a0dc9536c8))
+
 ## [0.19.2](https://github.com/nihalgonsalves/esconfig/compare/esconfig-v0.19.1...esconfig-v0.19.2) (2026-12-27)
 
 
